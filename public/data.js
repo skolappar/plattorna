@@ -204,11 +204,11 @@
       return s;
     },
     dal: function () {
-      var s = sky(false) + mark(200, '#C8B89A');
-      s += '<polygon points="0,200 320,200 480,520 0,520" fill="#8A7A66"/>';
-      s += '<polygon points="1000,200 680,200 520,520 1000,520" fill="#8A7A66"/>';
-      s += '<path d="M480 520 Q500 360 500 200 L500 200 Q500 360 520 520 Z" fill="#B9A886"/>';
-      s += '<text x="500" y="150" text-anchor="middle" font-size="26" fill="#5C5344">en djup dal med branta sidor</text>';
+      var s = sky(false);
+      /* en U-dal: branta sidor och en bred, flat botten (en flod gräver i stället ett smalt V) */
+      s += '<path d="M0 200 L290 200 Q318 300 330 400 Q340 470 400 470 L600 470 Q660 470 670 400 Q682 300 710 200 L1000 200 L1000 520 L0 520 Z" fill="#8A7A66"/>';
+      s += '<path d="M330 400 Q340 470 400 470 L600 470 Q660 470 670 400" fill="none" stroke="#5E8C4A" stroke-width="10"/>';
+      s += '<text x="500" y="150" text-anchor="middle" font-size="26" fill="#5C5344">en bred dal formad som ett U</text>';
       return s;
     }
   };
@@ -227,8 +227,8 @@
       forkl: 'När plattorna glider förbi varandra fastnar de, bygger upp spänning och släpper plötsligt – då skakar marken. Det är en jordbävning.' },
     { niva: 1, scen: 'havsgrav', fraga: 'En havsplatta glider in under en kontinentalplatta. Vad bildas?',
       ratt: 'En djuphavsgrav', fel: ['En sanddyn', 'Ett floddelta'],
-      forkl: 'Där havsplattan böjer sig ned under kontinenten bildas en djup djuphavsgrav, till exempel Marianergraven.' },
-    { niva: 1, scen: 'vulkan', fraga: 'Hett magma tränger upp genom en spricka i marken. Vad bildas?',
+      forkl: 'Där havsplattan böjer sig ned under kontinenten bildas en djuphavsgrav, till exempel Marianergraven.' },
+    { niva: 1, scen: 'vulkan', fraga: 'Het magma tränger upp genom en spricka i marken. Vad bildas?',
       ratt: 'En vulkan', fel: ['En glaciär', 'Ett delta'],
       forkl: 'När magma tränger upp genom en spricka byggs ett berg upp av lava och aska – en vulkan.' },
 
@@ -245,7 +245,7 @@
     { niva: 2, scen: 'glaciar', fraga: 'En glaciär rör sig långsamt över marken. Vad gör glaciären?',
       ratt: 'Skaver och slipar marken', fel: ['Bygger upp nya berg', 'Värmer upp marken'],
       forkl: 'Glaciärens is med sten i botten skaver mot marken och slipar den. Det är en mycket stark erosion.' },
-    { niva: 2, scen: 'rot', fraga: 'En träds rot växer in i en spricka i berget. Vad händer?',
+    { niva: 2, scen: 'rot', fraga: 'Ett träds rot växer in i en spricka i berget. Vad händer?',
       ratt: 'Roten spränger berget', fel: ['Roten lagar berget', 'Roten smälter berget'],
       forkl: 'Roten pressar isär sprickan när den växer och spränger loss bitar av berget – biologisk vittring.' },
 
@@ -262,7 +262,7 @@
     { niva: 3, scen: 'moran', fraga: 'En glaciär smälter och lämnar kvar grus och sten. Vad kallas det?',
       ratt: 'Morän', fel: ['Lava', 'Delta'],
       forkl: 'Grus och sten som en glaciär har fört med sig och lämnat kvar kallas morän. Mycket av Sveriges mark är morän.' },
-    { niva: 3, scen: 'dal', fraga: 'En djup dal med branta sidor har grävts ut. Vilken kraft har gjort det?',
+    { niva: 3, scen: 'dal', fraga: 'En bred dal med branta sidor och flat botten, formad som ett U, har grävts ut. Vilken kraft har gjort det?',
       ratt: 'En glaciär', fel: ['Vinden', 'En flod'],
       forkl: 'En glaciär skär ut en dal med branta, jämna sidor och en flat botten. En flod gräver i stället en smalare V-dal.' }
   ];

@@ -10,8 +10,6 @@ window.__ROST = {
  "Två plattor glider förbi varandra. Vad händer då?": "1710f23cbb",
  "När plattorna glider förbi varandra fastnar de, bygger upp spänning och släpper plötsligt – då skakar marken. Det är en jordbävning.": "8d401d02d8",
  "En havsplatta glider in under en kontinentalplatta. Vad bildas?": "843be1afd2",
- "Där havsplattan böjer sig ned under kontinenten bildas en djup djuphavsgrav, till exempel Marianergraven.": "88d4c61242",
- "Hett magma tränger upp genom en spricka i marken. Vad bildas?": "3e31df5c7a",
  "När magma tränger upp genom en spricka byggs ett berg upp av lava och aska – en vulkan.": "96d5901f55",
  "Vatten fryser i en spricka i berget. Vad gör frosten med berget?": "3f970ad553",
  "Vatten tar större plats när det fryser. Isen pressar isär sprickan så att berget sprängs sönder – frostvittring.": "f87b33c5f6",
@@ -21,7 +19,6 @@ window.__ROST = {
  "Sandkornen som vinden bär med sig slipar klippan slät och rund. Det är vinderosion.": "3608716f8f",
  "En glaciär rör sig långsamt över marken. Vad gör glaciären?": "3dc2a4bebe",
  "Glaciärens is med sten i botten skaver mot marken och slipar den. Det är en mycket stark erosion.": "92828a563e",
- "En träds rot växer in i en spricka i berget. Vad händer?": "e7b91e98c0",
  "Roten pressar isär sprickan när den växer och spränger loss bitar av berget – biologisk vittring.": "25a0f52030",
  "En flod når havet och tappar fart. Vad bildas?": "87711848e1",
  "När floden saktar in sjunker sand och lera till botten och bygger upp ett delta – avlagring.": "9231d81915",
@@ -31,10 +28,13 @@ window.__ROST = {
  "Stenar som rullar mot varandra nöts ned och blir runda och släta. Det ser du på stenar i en flodbädd.": "6426adebf4",
  "En glaciär smälter och lämnar kvar grus och sten. Vad kallas det?": "134f554c2b",
  "Grus och sten som en glaciär har fört med sig och lämnat kvar kallas morän. Mycket av Sveriges mark är morän.": "b42459e4b7",
- "En djup dal med branta sidor har grävts ut. Vilken kraft har gjort det?": "0e6880ddb3",
  "En glaciär skär ut en dal med branta, jämna sidor och en flat botten. En flod gräver i stället en smalare V-dal.": "343316cf59",
  "Inte riktigt. Titta på bilden en gång till och försök igen.": "5a8deb8565",
  "Titta på kortet som pulserar. Där står svaret.": "a6697c98dc",
  "Nivån är klar. Bra jobbat!": "3e46844c32",
- "Alla nivåer är klara. Vilken geolog du är!": "4050959676"
+ "Alla nivåer är klara. Vilken geolog du är!": "4050959676",
+ "Där havsplattan böjer sig ned under kontinenten bildas en djuphavsgrav, till exempel Marianergraven.": "371bb0dbf5",
+ "Het magma tränger upp genom en spricka i marken. Vad bildas?": "90e94b6c04",
+ "Ett träds rot växer in i en spricka i berget. Vad händer?": "38b1e7eefe",
+ "En bred dal med branta sidor och flat botten, formad som ett U, har grävts ut. Vilken kraft har gjort det?": "682823dfcb"
 };
